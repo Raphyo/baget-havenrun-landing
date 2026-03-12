@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HavenRun - AI That Runs Rental Properties, Not Just Tracks Them</title>
+    <meta name="description" content="Stop getting woken up at 2am for maintenance calls. HavenRun's AI handles tenant requests, dispatches vendors, and manages everything before you check your phone.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="assets/logo.svg" alt="HavenRun" class="logo-img">
+                    <span class="logo-text">HavenRun</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#demo" class="cta-btn">Get Demo</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>AI That Runs Rental Properties, Not Just Tracks Them</h1>
+                    <p class="hero-subtitle">Stop getting woken up at 2am for maintenance calls. HavenRun handles tenant requests, dispatches vendors, and manages everything before you check your phone.</p>
+                    <div class="hero-cta">
+                        <button class="primary-btn" onclick="openDemoModal()">Start Free Trial</button>
+                        <button class="secondary-btn" onclick="scrollToSection('features')">See How It Works</button>
+                    </div>
+                    <div class="trust-indicators">
+                        <span>✓ 2-week setup</span>
+                        <span>✓ 97% automation rate</span>
+                        <span>✓ No more 2am calls</span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="notification">
+                                <div class="notification-header">
+                                    <span class="time">2:23 AM</span>
+                                    <span class="status solved">✓ Solved</span>
+                                </div>
+                                <div class="notification-content">
+                                    <h4>Unit 4B - Leaky Faucet</h4>
+                                    <p>AI diagnosed issue, dispatched plumber, tenant received instructions. Work order: #HR-2847</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem/Solution -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Hidden Cost of Being "Always On"</h2>
+                <p>Property managers lose 2-3 hours of sleep weekly handling after-hours maintenance calls. Each delayed response costs $150+ in tenant satisfaction and vendor rush fees.</p>
+            </div>
+            <div class="comparison-grid">
+                <div class="comparison-card before">
+                    <div class="card-header">
+                        <h3>Before HavenRun</h3>
+                        <span class="emoji">😴💔</span>
+                    </div>
+                    <ul>
+                        <li>2am phone calls for every issue</li>
+                        <li>Tenant frustration during emergencies</li>
+                        <li>Rush fees for after-hours vendors</li>
+                        <li>Missed calls = angry tenants</li>
+                        <li>Manual vendor coordination</li>
+                    </ul>
+                </div>
+                <div class="comparison-card after">
+                    <div class="card-header">
+                        <h3>With HavenRun</h3>
+                        <span class="emoji">🤖✨</span>
+                    </div>
+                    <ul>
+                        <li>AI handles 97% of requests instantly</li>
+                        <li>Immediate tenant responses & guidance</li>
+                        <li>Auto-dispatch to available vendors</li>
+                        <li>Smart escalation for real emergencies</li>
+                        <li>Morning digest of all activity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Three-Layer AI That Never Sleeps</h2>
+                <p>While you rest, HavenRun triages, diagnoses, and dispatches - handling maintenance requests end-to-end.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>AI Intake & Triage</h3>
+                    <p>Accepts requests via SMS, web, or voice. Instantly classifies urgency (emergency/urgent/routine) and provides immediate tenant guidance.</p>
+                    <div class="feature-details">
+                        <span class="detail-tag">SMS Integration</span>
+                        <span class="detail-tag">Photo Analysis</span>
+                        <span class="detail-tag">Voice Recognition</span>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Auto-Dispatch Engine</h3>
+                    <p>Matches issues to your vendor roster by trade, availability, and location. Sends work orders and confirms scheduling automatically.</p>
+                    <div class="feature-details">
+                        <span class="detail-tag">Vendor Matching</span>
+                        <span class="detail-tag">Calendar Sync</span>
+                        <span class="detail-tag">Cost Estimation</span>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Manager Dashboard</h3>
+                    <p>Real-time incident tracking, AI decision logs, cost approval queue, and morning digest. Full visibility, zero interruption.</p>
+                    <div class="feature-details">
+                        <span class="detail-tag">Real-time Updates</span>
+                        <span class="detail-tag">Cost Controls</span>
+                        <span class="detail-tag">Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>From Tenant Request to Resolution in Minutes</h2>
+            </div>
+            <div class="workflow-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Tenant Reports Issue</h4>
+                        <p>Via SMS, web form, or voice call. AI captures details and photos.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>AI Diagnosis & Triage</h4>
+                        <p>Classifies urgency, diagnoses likely cause, sends immediate tenant response.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Auto-Dispatch</h4>
+                        <p>Matches to available vendor, sends work order, schedules appointment.</p>
+                    </div>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Manager Notified</h4>
+                        <p>Morning digest or instant alert for true emergencies only.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Property Managers Who Value Their Sleep</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"HavenRun saved my sanity. I went from 15+ after-hours calls per week to maybe 1 true emergency per month. My vendors love the clear work orders, and tenants get help immediately."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Sarah Martinez</strong>
+                            <span>Austin Property Management - 78 units</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The ROI is insane. We're saving $800/month in rush fees alone, plus our tenant retention improved 23% since implementing HavenRun. It just works."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Michael Chen</strong>
+                            <span>Phoenix Residential Partners - 156 units</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Setup took 10 days. The AI is scary-good at diagnosing issues from tenant descriptions. My family finally has their evenings and weekends back."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <strong>Jennifer Rodriguez</strong>
+                            <span>Tampa Bay Properties - 43 units</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="stats-row">
+                <div class="stat">
+                    <div class="stat-number">97%</div>
+                    <div class="stat-label">Automation Rate</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">$1,200</div>
+                    <div class="stat-label">Avg Monthly Savings</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">23%</div>
+                    <div class="stat-label">Better Tenant Retention</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">2 weeks</div>
+                    <div class="stat-label">Full Setup Time</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple Pricing That Pays for Itself</h2>
+                <p>Most property managers save their entire subscription cost from reduced rush fees alone.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="pricing-subtitle">Perfect for small portfolios</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li>✓ AI triage & basic auto-dispatch</li>
+                            <li>✓ Up to 25 properties</li>
+                            <li>✓ SMS, web, voice intake</li>
+                            <li>✓ Vendor roster management</li>
+                            <li>✓ Morning digest reports</li>
+                            <li>✓ Email support</li>
+                        </ul>
+                    </div>
+                    <a href="https://buy.stripe.com/test_fZu4gB7cZgyL8vLadP4wM0f" class="pricing-btn primary-btn" target="_blank">Start Free Trial</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">249</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="pricing-subtitle">For growing portfolios</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li>✓ Full AI automation suite</li>
+                            <li>✓ Up to 100 properties</li>
+                            <li>✓ Advanced analytics & insights</li>
+                            <li>✓ Custom vendor integrations</li>
+                            <li>✓ Cost approval workflows</li>
+                            <li>✓ Priority phone support</li>
+                            <li>✓ Custom escalation rules</li>
+                        </ul>
+                    </div>
+                    <a href="https://buy.stripe.com/test_5kQ28tcxj5U78vLadP4wM0g" class="pricing-btn primary-btn" target="_blank">Start Free Trial</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">599</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="pricing-subtitle">For large operations</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li>✓ Unlimited properties</li>
+                            <li>✓ Custom integrations & API</li>
+                            <li>✓ Dedicated success manager</li>
+                            <li>✓ White-label options</li>
+                            <li>✓ Advanced compliance features</li>
+                            <li>✓ 24/7 priority support</li>
+                            <li>✓ Custom training & onboarding</li>
+                        </ul>
+                    </div>
+                    <a href="https://buy.stripe.com/test_fZu3cx2WJeqD9zP99L4wM0h" class="pricing-btn primary-btn" target="_blank">Contact Sales</a>
+                </div>
+            </div>
+            <div class="pricing-note">
+                <p>All plans include 14-day free trial • No setup fees • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Sleep Through the Night Again?</h2>
+                <p>Join property managers who've eliminated 97% of after-hours calls. Setup takes 2 weeks, savings start immediately.</p>
+                <div class="cta-buttons">
+                    <button class="primary-btn large" onclick="openDemoModal()">Start Free Trial</button>
+                    <button class="secondary-btn large" onclick="openDemoModal()">Schedule Demo</button>
+                </div>
+                <div class="cta-guarantee">
+                    <span>✓ 14-day free trial</span>
+                    <span>✓ 2-week setup guarantee</span>
+                    <span>✓ No long-term contracts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="assets/logo.svg" alt="HavenRun" class="logo-img">
+                        <span class="logo-text">HavenRun</span>
+                    </div>
+                    <p>AI that runs rental properties, not just tracks them.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#demo">Demo</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">Support</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="mailto:raphaelvannerom@gmail.com">About</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">Careers</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">Contact</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">Privacy</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="mailto:raphaelvannerom@gmail.com">Blog</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">Help Center</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">API Docs</a>
+                        <a href="mailto:raphaelvannerom@gmail.com">Status</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HavenRun. All rights reserved.</p>
+                <p>Contact: <a href="mailto:raphaelvannerom@gmail.com">raphaelvannerom@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Demo Modal -->
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDemoModal()">&times;</span>
+            <h3>Get Started with HavenRun</h3>
+            <p>Ready to eliminate 97% of your after-hours maintenance calls?</p>
+            <form class="demo-form" onsubmit="handleDemoSubmit(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="number" placeholder="Number of Properties" required>
+                <select required>
+                    <option value="">Select Plan Interest</option>
+                    <option value="starter">Starter ($99/month)</option>
+                    <option value="professional">Professional ($249/month)</option>
+                    <option value="enterprise">Enterprise ($599/month)</option>
+                </select>
+                <button type="submit" class="primary-btn">Start Free Trial</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
